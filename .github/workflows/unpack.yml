@@ -1,0 +1,30 @@
+name: Desempacotar site
+
+on:
+  push:
+    paths:
+      - "upload/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Juntar as partes e extrair o site
+        run: |
+          cat upload/site.zip.part* > /tmp/site.zip
+          unzip -o -q /tmp/site.zip -d .
+          git rm -r -q upload
+
+      - name: Guardar os ficheiros no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Site: ficheiros extraídos do pacote de upload"
+          git push
