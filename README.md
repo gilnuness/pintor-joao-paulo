@@ -2,6 +2,8 @@
 
 Site da obra do pintor João Paulo: pintura, desenho, gravura, fotografia, escultura e cerâmica.
 
+**Preview do site:** https://gilnuness.github.io/pintor-joao-paulo/
+
 Redesign do antigo [pintorjoaopaulo.pt](https://www.pintorjoaopaulo.pt/), com todo o conteúdo original, mais informação da Fundação Calouste Gulbenkian (Centro de Arte Moderna e História das Exposições), do Centro Português de Serigrafia, do BUALA e da Third Text Africa.
 
 ## Estrutura
