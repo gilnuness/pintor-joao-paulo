@@ -57,7 +57,7 @@ a{color:inherit;text-decoration:none}
 .hero-text{display:flex;flex-direction:column;justify-content:space-between;gap:32px}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--vermillion);margin-right:12px}
 .name-row{display:flex;align-items:center;gap:36px;margin:28px 0}
-.symbol{width:300px;height:auto;color:var(--ink);flex-shrink:1;min-width:0}
+.symbol{display:block;width:300px;aspect-ratio:289.5/241.25;background-color:var(--muted);-webkit-mask:url(simbolo.svg) center/contain no-repeat;mask:url(simbolo.svg) center/contain no-repeat;flex-shrink:1;min-width:0}
 .tagline{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.2;color:var(--ink-soft)}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .portrait img{width:100%;aspect-ratio:3/4;object-fit:cover}
